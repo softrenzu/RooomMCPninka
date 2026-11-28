@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-11-28T07:59:29.321133+00:00",
-    "tokyo": "2026-11-28T16:59:29.321133+09:00"
+    "utc": "2026-11-28T17:38:21.094519+00:00",
+    "tokyo": "2026-11-29T02:38:21.094519+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,30 +27,10 @@
     "DX",
     "AI"
   ],
-  "count": 290,
+  "count": 289,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-11-28T09:00:00.000Z",
-      "acceptance_start_datetime": "2026-06-22T07:00:00.000Z",
-      "id": "a0WJ200000CDZzQMAX",
-      "institution_name": null,
-      "name": "S-00009257",
-      "subsidy_max_limit": 2200000,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（地域再エネ水素ステーション保守点検等支援事業）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "導入",
-        "設備",
-        "地域",
-        "環境"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-11-30T03:00:00.000Z",
       "acceptance_start_datetime": "2026-07-07T09:00:00.000Z",
@@ -2041,7 +2021,6 @@
       "target_number_of_employees": "従業員数の制約なし",
       "title": "岡崎ものづくり支援補助金（プラットフォーム活用事業）",
       "matched_keywords": [
-        "事業",
         "支援",
         "補助",
         "開発"
