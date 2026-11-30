@@ -1,25 +1,40 @@
 {
   "generated_at": {
-    "utc": "2026-11-30T00:25:44.474428+00:00",
-    "tokyo": "2026-11-30T09:25:44.474428+09:00"
+    "utc": "2026-11-30T13:56:15.682914+00:00",
+    "tokyo": "2026-11-30T22:56:15.682914+09:00"
   },
-  "count": 1,
+  "count": 2,
   "items": [
     {
-      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-29T23:00:00.000Z",
-      "id": "a0WJ200000CDdemMAD",
+      "acceptance_end_datetime": "2026-12-21T08:00:00.000Z",
+      "acceptance_start_datetime": "2026-11-30T01:00:00.000Z",
+      "id": "a0WfQ000003xRGzUAM",
       "institution_name": null,
-      "name": "S-00009552",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金①",
+      "name": "S-00010008",
+      "subsidy_max_limit": 3000000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "300名以下",
+      "title": "【令和９年度・第１回】INPIT外国出願補助金",
       "matched_keywords": [
-        "事業",
         "支援",
         "補助",
-        "促進"
+        "促進",
+        "研究"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-03-31T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-10-28T06:35:00.000Z",
+      "id": "a0WfQ00000458U5UAI",
+      "institution_name": null,
+      "name": "S-00010030",
+      "subsidy_max_limit": 1000000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "300名以下",
+      "title": "令和８年度介護支援専門員再就業等支援事業の実施に伴う介護と仕事の両立支援制度整備奨励金",
+      "matched_keywords": [
+        "事業",
+        "支援"
       ]
     }
   ]
