@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-11-30T13:56:15.682914+00:00",
-    "tokyo": "2026-11-30T22:56:15.682914+09:00"
+    "utc": "2026-12-01T05:52:09.737354+00:00",
+    "tokyo": "2026-12-01T14:52:09.737354+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,334 +27,10 @@
     "DX",
     "AI"
   ],
-  "count": 282,
+  "count": 270,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-11-30T14:45:00.000Z",
-      "acceptance_start_datetime": "2024-10-29T15:00:00.000Z",
-      "id": "a0WJ200000CDKBZMA5",
-      "institution_name": "病院勤務者勤務環境改善事業・救急医療体制強化事業",
-      "name": "S-00006124",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和６年度　病院勤務者勤務環境改善事業・救急医療体制強化事業（実績報告）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "設備",
-        "人材",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:45:00.000Z",
-      "acceptance_start_datetime": "2026-04-13T15:00:00.000Z",
-      "id": "a0WJ200000CDYsRMAX",
-      "institution_name": null,
-      "name": "S-00009100",
-      "subsidy_max_limit": 100000,
-      "target_area_search": "静岡県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "森・川・海ごみ削減実践活動支援事業補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "助成",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-08-31T15:00:00.000Z",
-      "id": "a0WJ200000CDdueMAD",
-      "institution_name": null,
-      "name": "S-00009651",
-      "subsidy_max_limit": 6000000,
-      "target_area_search": "岩手県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【岩手】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "助成",
-        "設備",
-        "地域",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-08-31T15:00:00.000Z",
-      "id": "a0WJ200000CDe6cMAD",
-      "institution_name": null,
-      "name": "S-00009729",
-      "subsidy_max_limit": 6000000,
-      "target_area_search": "沖縄県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【沖縄】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "助成",
-        "設備",
-        "地域",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-08-31T15:00:00.000Z",
-      "id": "a0WJ200000CDe6YMAT",
-      "institution_name": null,
-      "name": "S-00009725",
-      "subsidy_max_limit": 6000000,
-      "target_area_search": "熊本県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【熊本】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "助成",
-        "設備",
-        "地域",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2025-10-29T00:00:00.000Z",
-      "id": "a0WJ200000CDWQuMAP",
-      "institution_name": null,
-      "name": "S-00007620",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和６年度病院勤務者勤務環境改善事業・救急医療体制強化事業【仕入控除税額報告】",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "人材",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-07-07T09:00:00.000Z",
-      "id": "a0WJ200000CDa1gMAD",
-      "institution_name": null,
-      "name": "S-00009264",
-      "subsidy_max_limit": 72000000,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度二酸化炭素排出抑制対策事業費等補助金（運輸部門等の脱炭素化に向けた先進的システム社会実装促進事業のうち、農業機械の電動化促進事業）",
-      "matched_keywords": [
-        "事業",
-        "補助",
-        "促進",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-04-01T00:00:00.000Z",
-      "id": "a0WJ200000CDYUmMAP",
-      "institution_name": null,
-      "name": "S-00008746",
-      "subsidy_max_limit": 2000000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度多様な体験型観光推進事業補助金",
-      "matched_keywords": [
-        "事業",
-        "補助",
-        "助成",
-        "観光",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-04-14T15:00:00.000Z",
-      "id": "a0WJ200000CDXvUMAX",
-      "institution_name": null,
-      "name": "S-00008317",
-      "subsidy_max_limit": 500000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度東京都医療ＤＸ人材育成支援事業",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "導入",
-        "デジタル",
-        "人材",
-        "DX"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-10T01:00:00.000Z",
-      "id": "a0WJ200000CDY36MAH",
-      "institution_name": null,
-      "name": "S-00008411",
-      "subsidy_max_limit": 1500000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度課題解決型製品・サービス等の販路拡大助成",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "助成",
-        "開発",
-        "促進",
-        "デジタル",
-        "販路",
-        "DX"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-08-06T00:00:00.000Z",
-      "id": "a0WJ200000CDdNtMAL",
-      "institution_name": null,
-      "name": "S-00009511",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度障害者施設等物価高騰緊急対策事業",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "地域"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-01T00:00:00.000Z",
-      "id": "a0WJ200000CDaTDMA1",
-      "institution_name": null,
-      "name": "S-00009312",
-      "subsidy_max_limit": 1800000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "300名以下",
-      "title": "女性の活躍推進に向けた職場環境改善奨励金　支給申請",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-07-14T00:00:00.000Z",
-      "id": "a0WJ200000CDbYxMAL",
-      "institution_name": null,
-      "name": "S-00009393",
-      "subsidy_max_limit": 200000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "100名以下",
-      "title": "女性活躍情報公開促進奨励金　中止届",
-      "matched_keywords": [
-        "促進",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-01T00:00:00.000Z",
-      "id": "a0WJ200000CDaTFMA1",
-      "institution_name": null,
-      "name": "S-00009314",
-      "subsidy_max_limit": 200000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "100名以下",
-      "title": "女性活躍情報公開促進奨励金　支給申請",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "促進",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-09-30T15:00:00.000Z",
-      "id": "a0WfQ000003aZqLUAU",
-      "institution_name": null,
-      "name": "S-00009903",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "促進"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-06-14T15:00:00.000Z",
-      "id": "a0WfQ000003ot1BUAQ",
-      "institution_name": null,
-      "name": "S-00009975",
-      "subsidy_max_limit": 300000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "東京都商店街防災力向上緊急支援事業",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "助成",
-        "地域"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-01T15:00:00.000Z",
-      "id": "a0WfQ000003ykxVUAQ",
-      "institution_name": null,
-      "name": "S-00010010",
-      "subsidy_max_limit": 0,
-      "target_area_search": "福島県",
-      "target_number_of_employees": "300名以下",
-      "title": "福島県中小企業特別高圧電気料金支援補助金（第８次）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-11-30T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-10-18T15:00:00.000Z",
-      "id": "a0WJ200000CDeYeMAL",
-      "institution_name": null,
-      "name": "S-00009811",
-      "subsidy_max_limit": 30000000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "観光関連事業者のDX・経営力強化支援事業補助金（令和８年度第２回募集）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "開発",
-        "促進",
-        "観光",
-        "デジタル",
-        "DX"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-12-01T08:00:00.000Z",
       "acceptance_start_datetime": "2026-04-10T00:00:00.000Z",
@@ -527,6 +203,22 @@
     },
     {
       "acceptance_end_datetime": "2026-12-14T07:00:00.000Z",
+      "acceptance_start_datetime": "2026-11-30T15:00:00.000Z",
+      "id": "a0WJ200000CDXkTMAX",
+      "institution_name": null,
+      "name": "S-00008193",
+      "subsidy_max_limit": 1500000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度展示会出展助成事業",
+      "matched_keywords": [
+        "事業",
+        "助成",
+        "販路"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2026-12-14T07:00:00.000Z",
       "acceptance_start_datetime": "2026-11-16T00:00:00.000Z",
       "id": "a0WfQ000003rcVFUAY",
       "institution_name": null,
@@ -590,6 +282,23 @@
         "支援",
         "促進",
         "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2026-12-15T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-01T01:00:00.000Z",
+      "id": "a0WfQ000004H0qvUAC",
+      "institution_name": null,
+      "name": "S-00010068",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募",
+      "matched_keywords": [
+        "開発",
+        "促進",
+        "研究",
+        "省エネ"
       ]
     },
     {
@@ -1454,6 +1163,37 @@
     },
     {
       "acceptance_end_datetime": "2026-12-31T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-12-01T00:00:00.000Z",
+      "id": "a0WJ200000CDaTDMA1",
+      "institution_name": null,
+      "name": "S-00009312",
+      "subsidy_max_limit": 1800000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "300名以下",
+      "title": "女性の活躍推進に向けた職場環境改善奨励金　支給申請",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2026-12-31T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-08-14T00:00:00.000Z",
+      "id": "a0WJ200000CDbYxMAL",
+      "institution_name": null,
+      "name": "S-00009393",
+      "subsidy_max_limit": 200000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "100名以下",
+      "title": "女性活躍情報公開促進奨励金　中止届",
+      "matched_keywords": [
+        "促進",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2026-12-31T14:59:00.000Z",
       "acceptance_start_datetime": "2026-07-01T00:00:00.000Z",
       "id": "a0WJ200000CDbYuMAL",
       "institution_name": null,
@@ -1463,6 +1203,23 @@
       "target_number_of_employees": "100名以下",
       "title": "女性活躍情報公開促進奨励金　変更届",
       "matched_keywords": [
+        "促進",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2026-12-31T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-12-01T00:00:00.000Z",
+      "id": "a0WJ200000CDaTFMA1",
+      "institution_name": null,
+      "name": "S-00009314",
+      "subsidy_max_limit": 200000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "100名以下",
+      "title": "女性活躍情報公開促進奨励金　支給申請",
+      "matched_keywords": [
+        "事業",
+        "支援",
         "促進",
         "環境"
       ]
@@ -1831,6 +1588,23 @@
         "助成",
         "設備",
         "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-31T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-08-06T00:00:00.000Z",
+      "id": "a0WJ200000CDdNtMAL",
+      "institution_name": null,
+      "name": "S-00009511",
+      "subsidy_max_limit": 0,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度障害者施設等物価高騰緊急対策事業",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "補助",
+        "地域"
       ]
     },
     {
