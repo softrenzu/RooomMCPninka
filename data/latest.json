@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-01T05:52:09.737354+00:00",
-    "tokyo": "2026-12-01T14:52:09.737354+09:00"
+    "utc": "2026-12-02T02:56:27.355877+00:00",
+    "tokyo": "2026-12-02T11:56:27.355877+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,27 +27,10 @@
     "DX",
     "AI"
   ],
-  "count": 270,
+  "count": 273,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-12-01T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-04-10T00:00:00.000Z",
-      "id": "a0WJ200000CDYR2MAP",
-      "institution_name": null,
-      "name": "S-00008682",
-      "subsidy_max_limit": 5000000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "300名以下",
-      "title": "令和８年度海外商標対策支援助成事業",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "助成",
-        "販路"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-12-03T03:00:00.000Z",
       "acceptance_start_datetime": "2026-11-20T01:00:00.000Z",
@@ -1236,7 +1219,6 @@
       "title": "建築ＧＸ・ＤX推進事業（令和８年度）【代表事業者及び事業者の登録】",
       "matched_keywords": [
         "事業",
-        "支援",
         "補助",
         "DX"
       ]
@@ -2004,6 +1986,74 @@
       "target_area_search": "東京都",
       "target_number_of_employees": "従業員数の制約なし",
       "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金①",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "補助",
+        "促進"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-11-29T23:00:00.000Z",
+      "id": "a0WfQ000004RFGnUAO",
+      "institution_name": null,
+      "name": "S-00010114",
+      "subsidy_max_limit": 0,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金③",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "補助",
+        "促進"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-11-29T23:00:00.000Z",
+      "id": "a0WfQ000004REW1UAO",
+      "institution_name": null,
+      "name": "S-00010113",
+      "subsidy_max_limit": 0,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➁",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "補助",
+        "促進"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-11-29T23:00:00.000Z",
+      "id": "a0WfQ000004RFQTUA4",
+      "institution_name": null,
+      "name": "S-00010115",
+      "subsidy_max_limit": 0,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➃",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "補助",
+        "促進"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-11-29T23:00:00.000Z",
+      "id": "a0WfQ000004RG4nUAG",
+      "institution_name": null,
+      "name": "S-00010116",
+      "subsidy_max_limit": 0,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➄",
       "matched_keywords": [
         "事業",
         "支援",
@@ -4339,7 +4389,7 @@
       "acceptance_end_datetime": "2029-03-31T14:59:00.000Z",
       "acceptance_start_datetime": "2026-05-12T05:00:00.000Z",
       "id": "a0WJ200000CDYkBMAX",
-      "institution_name": null,
+      "institution_name": "ES（社員満足度）向上による若手人材確保・定着事業助成金",
       "name": "S-00009011",
       "subsidy_max_limit": 3000000,
       "target_area_search": "東京都",
