@@ -1,77 +1,8 @@
 {
   "generated_at": {
-    "utc": "2026-12-02T02:56:27.355877+00:00",
-    "tokyo": "2026-12-02T11:56:27.355877+09:00"
+    "utc": "2026-12-03T02:35:05.278261+00:00",
+    "tokyo": "2026-12-03T11:35:05.278261+09:00"
   },
-  "count": 4,
-  "items": [
-    {
-      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-29T23:00:00.000Z",
-      "id": "a0WfQ000004RFGnUAO",
-      "institution_name": null,
-      "name": "S-00010114",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金③",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "促進"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-29T23:00:00.000Z",
-      "id": "a0WfQ000004REW1UAO",
-      "institution_name": null,
-      "name": "S-00010113",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➁",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "促進"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-29T23:00:00.000Z",
-      "id": "a0WfQ000004RFQTUA4",
-      "institution_name": null,
-      "name": "S-00010115",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➃",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "促進"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-29T23:00:00.000Z",
-      "id": "a0WfQ000004RG4nUAG",
-      "institution_name": null,
-      "name": "S-00010116",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➄",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "促進"
-      ]
-    }
-  ]
+  "count": 0,
+  "items": []
 }

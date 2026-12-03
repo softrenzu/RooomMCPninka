@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-02T02:56:27.355877+00:00",
-    "tokyo": "2026-12-02T11:56:27.355877+09:00"
+    "utc": "2026-12-03T02:35:05.278261+00:00",
+    "tokyo": "2026-12-03T11:35:05.278261+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -1434,7 +1434,7 @@
       "acceptance_end_datetime": "2027-01-29T08:00:00.000Z",
       "acceptance_start_datetime": "2026-04-08T00:00:00.000Z",
       "id": "a0WJ200000CDYSPMA5",
-      "institution_name": "子育て支援型共同住宅推進事業",
+      "institution_name": null,
       "name": "S-00008696",
       "subsidy_max_limit": 0,
       "target_area_search": "全国",
@@ -1841,7 +1841,7 @@
       "acceptance_end_datetime": "2027-02-26T08:00:00.000Z",
       "acceptance_start_datetime": "2026-04-08T00:00:00.000Z",
       "id": "a0WJ200000CDYSAMA5",
-      "institution_name": "子育て支援型共同住宅推進事業",
+      "institution_name": null,
       "name": "S-00008693",
       "subsidy_max_limit": 0,
       "target_area_search": "全国",
@@ -3489,7 +3489,6 @@
       "target_number_of_employees": "従業員数の制約なし",
       "title": "今治市企業立地促進奨励金",
       "matched_keywords": [
-        "補助",
         "開発",
         "促進",
         "設備",
@@ -4660,7 +4659,7 @@
       "acceptance_end_datetime": "2040-12-31T03:00:00.000Z",
       "acceptance_start_datetime": "2026-10-01T03:00:00.000Z",
       "id": "a0WfQ000003kp5pUAA",
-      "institution_name": null,
+      "institution_name": "東京都救命救急センター施設整備等補助事業（運営費）",
       "name": "S-00009947",
       "subsidy_max_limit": 0,
       "target_area_search": "東京都",
