@@ -1,28 +1,8 @@
 {
   "generated_at": {
-    "utc": "2026-12-04T14:59:50.691380+00:00",
-    "tokyo": "2026-12-04T23:59:50.691380+09:00"
+    "utc": "2026-12-04T22:34:57.588771+00:00",
+    "tokyo": "2026-12-05T07:34:57.588771+09:00"
   },
-  "count": 1,
-  "items": [
-    {
-      "acceptance_end_datetime": "2027-03-31T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-05-18T05:00:00.000Z",
-      "id": "a0WJ200000CDYefMAH",
-      "institution_name": null,
-      "name": "S-00008912",
-      "subsidy_max_limit": 2000000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "導入",
-        "観光",
-        "デジタル"
-      ]
-    }
-  ]
+  "count": 0,
+  "items": []
 }

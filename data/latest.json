@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-04T14:59:50.691380+00:00",
-    "tokyo": "2026-12-04T23:59:50.691380+09:00"
+    "utc": "2026-12-04T22:34:57.588771+00:00",
+    "tokyo": "2026-12-05T07:34:57.588771+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -1121,6 +1121,8 @@
       "target_number_of_employees": "100名以下",
       "title": "女性活躍情報公開促進奨励金　変更届",
       "matched_keywords": [
+        "事業",
+        "支援",
         "促進",
         "環境"
       ]
@@ -4170,6 +4172,7 @@
       "title": "女性の活躍推進に向けた職場環境改善奨励金　実績報告",
       "matched_keywords": [
         "事業",
+        "支援",
         "環境"
       ]
     },
@@ -4202,6 +4205,7 @@
       "title": "女性活躍情報公開促進奨励金　実績報告",
       "matched_keywords": [
         "事業",
+        "支援",
         "促進",
         "環境"
       ]
@@ -4340,7 +4344,7 @@
       "acceptance_end_datetime": "2029-03-31T14:59:00.000Z",
       "acceptance_start_datetime": "2026-05-12T05:00:00.000Z",
       "id": "a0WJ200000CDYkBMAX",
-      "institution_name": "ES（社員満足度）向上による若手人材確保・定着事業助成金",
+      "institution_name": null,
       "name": "S-00009011",
       "subsidy_max_limit": 3000000,
       "target_area_search": "東京都",
