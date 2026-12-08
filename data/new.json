@@ -1,8 +1,25 @@
 {
   "generated_at": {
-    "utc": "2026-12-07T13:46:15.658114+00:00",
-    "tokyo": "2026-12-07T22:46:15.658114+09:00"
+    "utc": "2026-12-08T04:27:54.483874+00:00",
+    "tokyo": "2026-12-08T13:27:54.483874+09:00"
   },
-  "count": 0,
-  "items": []
+  "count": 1,
+  "items": [
+    {
+      "acceptance_end_datetime": "2027-01-07T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-08T01:00:00.000Z",
+      "id": "a0WfQ000004CX4LUAW",
+      "institution_name": null,
+      "name": "S-00010058",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の公募",
+      "matched_keywords": [
+        "事業",
+        "開発",
+        "研究"
+      ]
+    }
+  ]
 }
