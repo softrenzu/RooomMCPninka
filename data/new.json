@@ -1,24 +1,25 @@
 {
   "generated_at": {
-    "utc": "2026-12-08T04:27:54.483874+00:00",
-    "tokyo": "2026-12-08T13:27:54.483874+09:00"
+    "utc": "2026-12-08T18:43:06.655621+00:00",
+    "tokyo": "2026-12-09T03:43:06.655621+09:00"
   },
   "count": 1,
   "items": [
     {
-      "acceptance_end_datetime": "2027-01-07T03:00:00.000Z",
-      "acceptance_start_datetime": "2026-12-08T01:00:00.000Z",
-      "id": "a0WfQ000004CX4LUAW",
+      "acceptance_end_datetime": "2026-12-31T15:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-08T15:00:00.000Z",
+      "id": "a0WfQ000004IHhdUAG",
       "institution_name": null,
-      "name": "S-00010058",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
+      "name": "S-00010074",
+      "subsidy_max_limit": 50000,
+      "target_area_search": "東京都",
       "target_number_of_employees": "従業員数の制約なし",
-      "title": "「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の公募",
+      "title": "令和８年度在宅訪問実施薬局における防犯機器等導入支援事業",
       "matched_keywords": [
         "事業",
-        "開発",
-        "研究"
+        "支援",
+        "導入",
+        "環境"
       ]
     }
   ]
