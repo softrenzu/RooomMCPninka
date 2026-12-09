@@ -1,25 +1,63 @@
 {
   "generated_at": {
-    "utc": "2026-12-08T18:43:06.655621+00:00",
-    "tokyo": "2026-12-09T03:43:06.655621+09:00"
+    "utc": "2026-12-09T05:54:20.499547+00:00",
+    "tokyo": "2026-12-09T14:54:20.499547+09:00"
   },
-  "count": 1,
+  "count": 3,
   "items": [
     {
-      "acceptance_end_datetime": "2026-12-31T15:00:00.000Z",
-      "acceptance_start_datetime": "2026-12-08T15:00:00.000Z",
-      "id": "a0WfQ000004IHhdUAG",
+      "acceptance_end_datetime": "2026-12-28T07:30:00.000Z",
+      "acceptance_start_datetime": "2026-09-30T23:45:00.000Z",
+      "id": "a0WfQ000004W0x3UAC",
       "institution_name": null,
-      "name": "S-00010074",
+      "name": "S-00010131",
       "subsidy_max_limit": 50000,
-      "target_area_search": "東京都",
+      "target_area_search": "埼玉県",
       "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度在宅訪問実施薬局における防犯機器等導入支援事業",
+      "title": "川越市住宅改修補助金",
+      "matched_keywords": [
+        "支援",
+        "補助",
+        "地域"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-25T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-09T01:00:00.000Z",
+      "id": "a0WfQ000004LT4jUAG",
+      "institution_name": null,
+      "name": "S-00010078",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募",
+      "matched_keywords": [
+        "事業",
+        "開発",
+        "研究",
+        "実証"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-29T08:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-01T00:00:00.000Z",
+      "id": "a0WfQ000004WLztUAG",
+      "institution_name": null,
+      "name": "S-00010134",
+      "subsidy_max_limit": 2000000,
+      "target_area_search": "福井県",
+      "target_number_of_employees": "300名以下",
+      "title": "令和8年度第２回ふくいの逸品創造ファンド事業",
       "matched_keywords": [
         "事業",
         "支援",
-        "導入",
-        "環境"
+        "補助",
+        "助成",
+        "開発",
+        "設備",
+        "観光",
+        "販路",
+        "地域"
       ]
     }
   ]
