@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-11T07:39:20.981650+00:00",
-    "tokyo": "2026-12-11T16:39:20.981650+09:00"
+    "utc": "2026-12-12T02:34:18.115406+00:00",
+    "tokyo": "2026-12-12T11:34:18.115406+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -1106,6 +1106,7 @@
       "target_number_of_employees": "100名以下",
       "title": "女性活躍情報公開促進奨励金　中止届",
       "matched_keywords": [
+        "事業",
         "促進",
         "環境"
       ]
