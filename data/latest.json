@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-14T01:04:41.493566+00:00",
-    "tokyo": "2026-12-14T10:04:41.493566+09:00"
+    "utc": "2026-12-14T19:34:14.408304+00:00",
+    "tokyo": "2026-12-15T04:34:14.408304+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,112 +27,10 @@
     "DX",
     "AI"
   ],
-  "count": 280,
+  "count": 278,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-12-14T03:00:00.000Z",
-      "acceptance_start_datetime": "2026-11-09T04:00:00.000Z",
-      "id": "a0WfQ000003dVevUAE",
-      "institution_name": null,
-      "name": "S-00009912",
-      "subsidy_max_limit": 25000000000,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "GX地域共創補助金2026",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "促進",
-        "設備",
-        "地域"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-14T07:00:00.000Z",
-      "acceptance_start_datetime": "2026-11-30T15:00:00.000Z",
-      "id": "a0WJ200000CDXkTMAX",
-      "institution_name": null,
-      "name": "S-00008193",
-      "subsidy_max_limit": 1500000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度展示会出展助成事業",
-      "matched_keywords": [
-        "事業",
-        "助成",
-        "販路"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-14T07:00:00.000Z",
-      "acceptance_start_datetime": "2026-11-16T00:00:00.000Z",
-      "id": "a0WfQ000003rcVFUAY",
-      "institution_name": null,
-      "name": "S-00009995",
-      "subsidy_max_limit": 6000000,
-      "target_area_search": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "経営力強化に向けた創意工夫チャレンジ促進事業助成金（賃上げ重点コース）【令和8年度第3回】",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "助成",
-        "促進"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-14T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-04-01T01:00:00.000Z",
-      "id": "a0WJ200000CDXmVMAX",
-      "institution_name": null,
-      "name": "S-00008216",
-      "subsidy_max_limit": 500000,
-      "target_area_search": "全国",
-      "target_number_of_employees": "300名以下",
-      "title": "【令和８年度】INPIT外国出願補助金（中間手続補助）",
-      "matched_keywords": [
-        "支援",
-        "補助",
-        "促進",
-        "研究"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-14T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-10-01T00:00:00.000Z",
-      "id": "a0WJ200000CDaTEMA1",
-      "institution_name": null,
-      "name": "S-00009313",
-      "subsidy_max_limit": 1800000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "300名以下",
-      "title": "女性の活躍推進に向けた職場環境改善奨励金　撤回届",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-14T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-10-01T00:00:00.000Z",
-      "id": "a0WJ200000CDaTGMA1",
-      "institution_name": null,
-      "name": "S-00009315",
-      "subsidy_max_limit": 200000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "100名以下",
-      "title": "女性活躍情報公開促進奨励金　撤回届",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "促進",
-        "環境"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-12-15T03:00:00.000Z",
       "acceptance_start_datetime": "2026-12-01T01:00:00.000Z",
@@ -211,6 +109,21 @@
     },
     {
       "acceptance_end_datetime": "2026-12-15T08:00:00.000Z",
+      "acceptance_start_datetime": "2026-11-06T00:00:00.000Z",
+      "id": "a0WfQ000003pvCDUAY",
+      "institution_name": null,
+      "name": "S-00009982",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度２次公募 情報処理・サービス・製造産業事業費補助金 （重要鉱物に係るサプライチェーン強靱化事業）",
+      "matched_keywords": [
+        "事業",
+        "支援"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2026-12-15T08:00:00.000Z",
       "acceptance_start_datetime": "2026-11-02T08:00:00.000Z",
       "id": "a0WfQ000003iibVUAQ",
       "institution_name": null,
@@ -262,21 +175,6 @@
         "事業",
         "開発",
         "研究"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-16T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-06T00:00:00.000Z",
-      "id": "a0WfQ000003pvCDUAY",
-      "institution_name": null,
-      "name": "S-00009982",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度２次公募 情報処理・サービス・製造産業事業費補助金 （重要鉱物に係るサプライチェーン強靱化事業）",
-      "matched_keywords": [
-        "事業",
-        "支援"
       ]
     },
     {
@@ -1295,6 +1193,39 @@
       ]
     },
     {
+      "acceptance_end_datetime": "2027-01-14T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-11-01T00:00:00.000Z",
+      "id": "a0WJ200000CDaTEMA1",
+      "institution_name": null,
+      "name": "S-00009313",
+      "subsidy_max_limit": 1800000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "300名以下",
+      "title": "女性の活躍推進に向けた職場環境改善奨励金　撤回届",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-14T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-11-01T00:00:00.000Z",
+      "id": "a0WJ200000CDaTGMA1",
+      "institution_name": null,
+      "name": "S-00009315",
+      "subsidy_max_limit": 200000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "100名以下",
+      "title": "女性活躍情報公開促進奨励金　撤回届",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "促進",
+        "環境"
+      ]
+    },
+    {
       "acceptance_end_datetime": "2027-01-15T14:59:00.000Z",
       "acceptance_start_datetime": "2026-04-24T05:00:00.000Z",
       "id": "a0WJ200000CDWZ9MAP",
@@ -1330,6 +1261,50 @@
         "支援",
         "開発",
         "研究"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-22T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-14T03:00:00.000Z",
+      "id": "a0WfQ000004XbmTUAS",
+      "institution_name": null,
+      "name": "S-00010138",
+      "subsidy_max_limit": 4000000000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "補助",
+        "開発",
+        "促進",
+        "設備",
+        "研究",
+        "実証",
+        "デジタル",
+        "人材",
+        "地域",
+        "DX"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-22T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-14T03:00:00.000Z",
+      "id": "a0WfQ000004HcxpUAC",
+      "institution_name": null,
+      "name": "S-00010072",
+      "subsidy_max_limit": 4000000000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和７年度補正グローバルサウス未来志向型共創等事業費補助金（大型実証 非ＡＳＥＡＮ加盟国：二次公募）",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "補助",
+        "実証",
+        "環境",
+        "DX"
       ]
     },
     {
@@ -2382,7 +2357,6 @@
       "target_number_of_employees": "従業員数の制約なし",
       "title": "【さいたま市】令和８年度さいたま市創エネ・蓄エネ設備導入補助金",
       "matched_keywords": [
-        "事業",
         "補助",
         "導入",
         "設備",
@@ -4022,7 +3996,6 @@
       "matched_keywords": [
         "事業",
         "支援",
-        "補助",
         "設備",
         "地域"
       ]

@@ -1,40 +1,52 @@
 {
   "generated_at": {
-    "utc": "2026-12-14T01:04:41.493566+00:00",
-    "tokyo": "2026-12-14T10:04:41.493566+09:00"
+    "utc": "2026-12-14T19:34:14.408304+00:00",
+    "tokyo": "2026-12-15T04:34:14.408304+09:00"
   },
   "count": 2,
   "items": [
     {
-      "acceptance_end_datetime": "2027-01-07T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-12-14T00:00:00.000Z",
-      "id": "a0WfQ000004TGALUA4",
+      "acceptance_end_datetime": "2027-01-22T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-14T03:00:00.000Z",
+      "id": "a0WfQ000004XbmTUAS",
       "institution_name": null,
-      "name": "S-00010122",
-      "subsidy_max_limit": 10000000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "300名以下",
-      "title": "R8年度第2回 インキュベーション施設支援機能強化事業助成金",
+      "name": "S-00010138",
+      "subsidy_max_limit": 4000000000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
       "matched_keywords": [
         "事業",
         "支援",
-        "助成"
+        "補助",
+        "開発",
+        "促進",
+        "設備",
+        "研究",
+        "実証",
+        "デジタル",
+        "人材",
+        "地域",
+        "DX"
       ]
     },
     {
-      "acceptance_end_datetime": "2027-02-15T03:00:00.000Z",
-      "acceptance_start_datetime": "2026-12-14T01:00:00.000Z",
-      "id": "a0WfQ000004F3t9UAC",
+      "acceptance_end_datetime": "2027-01-22T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-14T03:00:00.000Z",
+      "id": "a0WfQ000004HcxpUAC",
       "institution_name": null,
-      "name": "S-00010062",
-      "subsidy_max_limit": 0,
+      "name": "S-00010072",
+      "subsidy_max_limit": 4000000000,
       "target_area_search": "全国",
       "target_number_of_employees": "従業員数の制約なし",
-      "title": "「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募",
+      "title": "令和７年度補正グローバルサウス未来志向型共創等事業費補助金（大型実証 非ＡＳＥＡＮ加盟国：二次公募）",
       "matched_keywords": [
         "事業",
-        "開発",
-        "研究"
+        "支援",
+        "補助",
+        "実証",
+        "環境",
+        "DX"
       ]
     }
   ]
