@@ -1,8 +1,41 @@
 {
   "generated_at": {
-    "utc": "2026-12-13T09:08:51.028071+00:00",
-    "tokyo": "2026-12-13T18:08:51.028071+09:00"
+    "utc": "2026-12-14T01:04:41.493566+00:00",
+    "tokyo": "2026-12-14T10:04:41.493566+09:00"
   },
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+    {
+      "acceptance_end_datetime": "2027-01-07T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-12-14T00:00:00.000Z",
+      "id": "a0WfQ000004TGALUA4",
+      "institution_name": null,
+      "name": "S-00010122",
+      "subsidy_max_limit": 10000000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "300名以下",
+      "title": "R8年度第2回 インキュベーション施設支援機能強化事業助成金",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "助成"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-15T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-14T01:00:00.000Z",
+      "id": "a0WfQ000004F3t9UAC",
+      "institution_name": null,
+      "name": "S-00010062",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募",
+      "matched_keywords": [
+        "事業",
+        "開発",
+        "研究"
+      ]
+    }
+  ]
 }
