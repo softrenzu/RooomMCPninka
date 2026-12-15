@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-14T19:34:14.408304+00:00",
-    "tokyo": "2026-12-15T04:34:14.408304+09:00"
+    "utc": "2026-12-15T15:28:36.775675+00:00",
+    "tokyo": "2026-12-16T00:28:36.775675+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -32,136 +32,6 @@
   "query_errors": [],
   "items": [
     {
-      "acceptance_end_datetime": "2026-12-15T03:00:00.000Z",
-      "acceptance_start_datetime": "2026-12-01T01:00:00.000Z",
-      "id": "a0WfQ000004H0qvUAC",
-      "institution_name": null,
-      "name": "S-00010068",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募",
-      "matched_keywords": [
-        "開発",
-        "促進",
-        "研究",
-        "省エネ"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-15T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-11-02T08:00:00.000Z",
-      "id": "a0WfQ000003tCA5UAM",
-      "institution_name": null,
-      "name": "S-00009997",
-      "subsidy_max_limit": 2000000,
-      "target_area_search": "熊本県",
-      "target_number_of_employees": "20名以下",
-      "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "設備",
-        "販路",
-        "地域",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-15T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-10-16T06:00:00.000Z",
-      "id": "a0WfQ000003lu8IUAQ",
-      "institution_name": null,
-      "name": "S-00009961",
-      "subsidy_max_limit": 500000000,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "導入",
-        "促進",
-        "設備",
-        "省エネ",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-15T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-10-13T00:00:00.000Z",
-      "id": "a0WfQ000003ao2zUAA",
-      "institution_name": null,
-      "name": "S-00009904",
-      "subsidy_max_limit": 2000000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "300名以下",
-      "title": "令和８年度 第３回 事業承継支援助成金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "助成",
-        "促進",
-        "地域"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-15T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-11-06T00:00:00.000Z",
-      "id": "a0WfQ000003pvCDUAY",
-      "institution_name": null,
-      "name": "S-00009982",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度２次公募 情報処理・サービス・製造産業事業費補助金 （重要鉱物に係るサプライチェーン強靱化事業）",
-      "matched_keywords": [
-        "事業",
-        "支援"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-15T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-11-02T08:00:00.000Z",
-      "id": "a0WfQ000003iibVUAQ",
-      "institution_name": null,
-      "name": "S-00009935",
-      "subsidy_max_limit": 2000000,
-      "target_area_search": "熊本県",
-      "target_number_of_employees": "20名以下",
-      "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞２次公募【商工会議所地区】",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "設備",
-        "販路",
-        "地域",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-15T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-11-05T06:00:00.000Z",
-      "id": "a0WfQ000003kEuHUAU",
-      "institution_name": null,
-      "name": "S-00009944",
-      "subsidy_max_limit": 2000000,
-      "target_area_search": "全国",
-      "target_number_of_employees": "20名以下",
-      "title": "小規模事業者持続化補助金＜創業型＞ 第４回受付締切",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "販路",
-        "地域",
-        "環境"
-      ]
-    },
-    {
       "acceptance_end_datetime": "2026-12-16T03:00:00.000Z",
       "acceptance_start_datetime": "2026-11-16T01:00:00.000Z",
       "id": "a0WfQ000003qLZhUAM",
@@ -175,6 +45,21 @@
         "事業",
         "開発",
         "研究"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2026-12-16T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-11-06T00:00:00.000Z",
+      "id": "a0WfQ000003pvCDUAY",
+      "institution_name": null,
+      "name": "S-00009982",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度２次公募 情報処理・サービス・製造産業事業費補助金 （重要鉱物に係るサプライチェーン強靱化事業）",
+      "matched_keywords": [
+        "事業",
+        "支援"
       ]
     },
     {
@@ -301,6 +186,22 @@
         "導入",
         "促進",
         "観光",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2026-12-18T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-10-01T00:00:00.000Z",
+      "id": "a0WJ200000CDaTEMA1",
+      "institution_name": null,
+      "name": "S-00009313",
+      "subsidy_max_limit": 1800000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "300名以下",
+      "title": "女性の活躍推進に向けた職場環境改善奨励金　撤回届",
+      "matched_keywords": [
+        "事業",
+        "支援",
         "環境"
       ]
     },
@@ -1195,22 +1096,6 @@
     {
       "acceptance_end_datetime": "2027-01-14T14:59:00.000Z",
       "acceptance_start_datetime": "2026-11-01T00:00:00.000Z",
-      "id": "a0WJ200000CDaTEMA1",
-      "institution_name": null,
-      "name": "S-00009313",
-      "subsidy_max_limit": 1800000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "300名以下",
-      "title": "女性の活躍推進に向けた職場環境改善奨励金　撤回届",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2027-01-14T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-01T00:00:00.000Z",
       "id": "a0WJ200000CDaTGMA1",
       "institution_name": null,
       "name": "S-00009315",
@@ -1842,6 +1727,106 @@
     },
     {
       "acceptance_end_datetime": "2027-02-15T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-15T02:00:00.000Z",
+      "id": "a0WJ200000CDYiwMAH",
+      "institution_name": null,
+      "name": "S-00008991",
+      "subsidy_max_limit": 7297000000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "①省CO2型プラスチック高度リサイクル設備導入事業（バリューチェーン）【令和８年度５次公募】",
+      "matched_keywords": [
+        "事業",
+        "補助",
+        "導入",
+        "促進",
+        "設備",
+        "研究",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-15T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-15T02:00:00.000Z",
+      "id": "a0WJ200000CDYjRMAX",
+      "institution_name": null,
+      "name": "S-00008997",
+      "subsidy_max_limit": 7297000000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "②化石資源由来プラスチックを代替する再生可能資源由来素材 の省CO2型製造設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+      "matched_keywords": [
+        "事業",
+        "補助",
+        "導入",
+        "促進",
+        "設備",
+        "研究",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-15T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-15T02:00:00.000Z",
+      "id": "a0WJ200000CDYkCMAX",
+      "institution_name": null,
+      "name": "S-00009012",
+      "subsidy_max_limit": 7297000000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "③太陽光パネルリサイクル設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+      "matched_keywords": [
+        "事業",
+        "補助",
+        "導入",
+        "促進",
+        "設備",
+        "研究",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-15T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-15T02:00:00.000Z",
+      "id": "a0WJ200000CDYkHMAX",
+      "institution_name": null,
+      "name": "S-00009013",
+      "subsidy_max_limit": 7297000000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "④リチウム蓄電池リサイクル設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+      "matched_keywords": [
+        "事業",
+        "補助",
+        "導入",
+        "促進",
+        "設備",
+        "研究",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-15T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-15T02:00:00.000Z",
+      "id": "a0WJ200000CDYk0MAH",
+      "institution_name": null,
+      "name": "S-00009004",
+      "subsidy_max_limit": 7297000000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "⑤金属破砕・選別設備導入事業（バリューチェーン）【第８年度第５次公募】",
+      "matched_keywords": [
+        "事業",
+        "補助",
+        "導入",
+        "促進",
+        "設備",
+        "研究",
+        "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-15T03:00:00.000Z",
       "acceptance_start_datetime": "2026-12-14T01:00:00.000Z",
       "id": "a0WfQ000004F3t9UAC",
       "institution_name": null,
@@ -1854,6 +1839,27 @@
         "事業",
         "開発",
         "研究"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-15T05:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-15T02:00:00.000Z",
+      "id": "a0WfQ000004PoIfUAK",
+      "institution_name": null,
+      "name": "S-00010102",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度 国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体最適化実証事業",
+      "matched_keywords": [
+        "事業",
+        "補助",
+        "促進",
+        "設備",
+        "研究",
+        "実証",
+        "デジタル",
+        "環境"
       ]
     },
     {
@@ -2241,23 +2247,6 @@
         "地域",
         "環境",
         "DX"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2027-02-28T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-05-29T05:00:00.000Z",
-      "id": "a0WJ200000CDYnpMAH",
-      "institution_name": null,
-      "name": "S-00009055",
-      "subsidy_max_limit": 1900000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "300名以下",
-      "title": "令和8年度 バス事業者人材開発支援奨励金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "開発",
-        "人材"
       ]
     },
     {
@@ -3047,7 +3036,6 @@
       "target_number_of_employees": "従業員数の制約なし",
       "title": "休廃止鉱山鉱害防止等工事費補助金（令和７年度補正）【中国監督部】",
       "matched_keywords": [
-        "事業",
         "補助",
         "促進"
       ]
@@ -3679,6 +3667,23 @@
         "開発",
         "促進",
         "研究"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-03-31T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-05-29T05:00:00.000Z",
+      "id": "a0WJ200000CDYnpMAH",
+      "institution_name": null,
+      "name": "S-00009055",
+      "subsidy_max_limit": 1900000,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "300名以下",
+      "title": "令和8年度 バス事業者人材開発支援奨励金",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "開発",
+        "人材"
       ]
     },
     {
