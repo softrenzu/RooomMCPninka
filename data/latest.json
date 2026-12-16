@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-16T08:40:57.700518+00:00",
-    "tokyo": "2026-12-16T17:40:57.700518+09:00"
+    "utc": "2026-12-16T19:30:16.048298+00:00",
+    "tokyo": "2026-12-17T04:30:16.048298+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -31,21 +31,6 @@
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-12-16T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-11-06T00:00:00.000Z",
-      "id": "a0WfQ000003pvCDUAY",
-      "institution_name": null,
-      "name": "S-00009982",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度２次公募 情報処理・サービス・製造産業事業費補助金 （重要鉱物に係るサプライチェーン強靱化事業）",
-      "matched_keywords": [
-        "事業",
-        "支援"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-12-17T08:00:00.000Z",
       "acceptance_start_datetime": "2026-02-05T05:00:00.000Z",
@@ -539,6 +524,22 @@
         "導入",
         "観光",
         "環境"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2026-12-28T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-11-16T01:00:00.000Z",
+      "id": "a0WfQ000003qLZhUAM",
+      "institution_name": null,
+      "name": "S-00009985",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
+      "matched_keywords": [
+        "事業",
+        "開発",
+        "研究"
       ]
     },
     {
