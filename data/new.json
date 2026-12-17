@@ -1,27 +1,8 @@
 {
   "generated_at": {
-    "utc": "2026-12-17T10:01:29.139605+00:00",
-    "tokyo": "2026-12-17T19:01:29.139605+09:00"
+    "utc": "2026-12-17T17:57:20.214450+00:00",
+    "tokyo": "2026-12-18T02:57:20.214450+09:00"
   },
-  "count": 1,
-  "items": [
-    {
-      "acceptance_end_datetime": "2027-02-26T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-12-17T03:00:00.000Z",
-      "id": "a0WfQ000004SNKLUA4",
-      "institution_name": null,
-      "name": "S-00010119",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度医療機関診療情報サイバーセキュリティ対策支援事業（事業拡充用）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "促進",
-        "デジタル"
-      ]
-    }
-  ]
+  "count": 0,
+  "items": []
 }

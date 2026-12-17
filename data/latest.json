@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-17T10:01:29.139605+00:00",
-    "tokyo": "2026-12-17T19:01:29.139605+09:00"
+    "utc": "2026-12-17T17:57:20.214450+00:00",
+    "tokyo": "2026-12-18T02:57:20.214450+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,30 +27,10 @@
     "DX",
     "AI"
   ],
-  "count": 276,
+  "count": 275,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-12-17T15:00:00.000Z",
-      "acceptance_start_datetime": "2026-02-05T05:00:00.000Z",
-      "id": "a0WJ200000CDX1KMAX",
-      "institution_name": null,
-      "name": "S-00007817",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "助成",
-        "促進",
-        "研究",
-        "人材",
-        "環境"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-12-18T06:00:00.000Z",
       "acceptance_start_datetime": "2026-05-11T01:00:00.000Z",
