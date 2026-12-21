@@ -1,51 +1,8 @@
 {
   "generated_at": {
-    "utc": "2026-12-21T10:49:49.686610+00:00",
-    "tokyo": "2026-12-21T19:49:49.686610+09:00"
+    "utc": "2026-12-21T21:09:12.772277+00:00",
+    "tokyo": "2026-12-22T06:09:12.772277+09:00"
   },
-  "count": 2,
-  "items": [
-    {
-      "acceptance_end_datetime": "2027-03-31T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-04-01T00:00:00.000Z",
-      "id": "a0WfQ000004YQPBUA4",
-      "institution_name": null,
-      "name": "S-00010144",
-      "subsidy_max_limit": 0,
-      "target_area_search": "北海道",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "旭川市 IT・デザイン関連企業 進出支援補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "促進",
-        "デジタル",
-        "地域",
-        "DX"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2027-09-30T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-12-03T00:00:00.000Z",
-      "id": "a0WfQ000004YQ93UAG",
-      "institution_name": null,
-      "name": "S-00010143",
-      "subsidy_max_limit": 0,
-      "target_area_search": "北海道",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【北海道旭川市】旭川市工業等振興促進条例に基づく助成等",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "助成",
-        "促進",
-        "設備",
-        "研究",
-        "地域",
-        "環境"
-      ]
-    }
-  ]
+  "count": 0,
+  "items": []
 }
