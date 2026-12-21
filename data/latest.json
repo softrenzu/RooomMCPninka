@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-20T19:23:24.044197+00:00",
-    "tokyo": "2026-12-21T04:23:24.044197+09:00"
+    "utc": "2026-12-21T00:29:07.560121+00:00",
+    "tokyo": "2026-12-21T09:29:07.560121+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -2645,6 +2645,7 @@
       "target_number_of_employees": "従業員数の制約なし",
       "title": "【愛知県大府市】大府市産業立地の奨励措置",
       "matched_keywords": [
+        "補助",
         "開発",
         "促進",
         "研究",
