@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-23T01:28:03.609320+00:00",
-    "tokyo": "2026-12-23T10:28:03.609320+09:00"
+    "utc": "2026-12-23T10:22:22.995702+00:00",
+    "tokyo": "2026-12-23T19:22:22.995702+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,51 +27,10 @@
     "DX",
     "AI"
   ],
-  "count": 271,
+  "count": 269,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-12-23T03:00:00.000Z",
-      "acceptance_start_datetime": "2026-10-05T01:00:00.000Z",
-      "id": "a0WfQ000003cAFxUAM",
-      "institution_name": null,
-      "name": "S-00009905",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（三次公募）",
-      "matched_keywords": [
-        "事業",
-        "補助",
-        "導入",
-        "促進",
-        "設備",
-        "省エネ",
-        "地域",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-23T03:00:00.000Z",
-      "acceptance_start_datetime": "2026-10-27T01:00:00.000Z",
-      "id": "a0WfQ000003rYGLUA2",
-      "institution_name": null,
-      "name": "S-00009992",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度_グリーンスローモビリティ等導入促進事業（三次公募）",
-      "matched_keywords": [
-        "事業",
-        "補助",
-        "導入",
-        "促進",
-        "設備",
-        "地域",
-        "環境"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-12-24T14:59:00.000Z",
       "acceptance_start_datetime": "2026-06-04T01:00:00.000Z",
