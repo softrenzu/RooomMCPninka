@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-24T01:32:55.104081+00:00",
-    "tokyo": "2026-12-24T10:32:55.104081+09:00"
+    "utc": "2026-12-24T10:37:07.896936+00:00",
+    "tokyo": "2026-12-24T19:37:07.896936+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,7 +27,7 @@
     "DX",
     "AI"
   ],
-  "count": 269,
+  "count": 270,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
@@ -136,24 +136,6 @@
         "支援",
         "助成",
         "販路"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-25T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-03-23T01:00:00.000Z",
-      "id": "a0WJ200000CDY2TMAX",
-      "institution_name": null,
-      "name": "S-00008405",
-      "subsidy_max_limit": 158000000,
-      "target_area_search": "北海道 / 宮城県 / 茨城県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 愛知県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 広島県 / 福岡県 / 佐賀県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "既存住宅流通活性化緊急促進事業",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "促進",
-        "地域"
       ]
     },
     {
@@ -363,7 +345,7 @@
       "acceptance_end_datetime": "2026-12-28T08:00:00.000Z",
       "acceptance_start_datetime": "2025-10-27T08:00:00.000Z",
       "id": "a0WJ200000CDVkeMAH",
-      "institution_name": "ものづくり補助金",
+      "institution_name": null,
       "name": "S-00007421",
       "subsidy_max_limit": 35000000,
       "target_area_search": "全国",
@@ -414,7 +396,7 @@
       "acceptance_end_datetime": "2026-12-28T08:15:00.000Z",
       "acceptance_start_datetime": "2026-03-31T23:30:00.000Z",
       "id": "a0WJ200000CDYTvMAP",
-      "institution_name": null,
+      "institution_name": "久留米市キッチンカー導入事業費補助金（令和８年度）",
       "name": "S-00008709",
       "subsidy_max_limit": 300000,
       "target_area_search": "福岡県",
@@ -433,7 +415,7 @@
       "acceptance_end_datetime": "2026-12-28T08:15:00.000Z",
       "acceptance_start_datetime": "2026-06-23T23:30:00.000Z",
       "id": "a0WJ200000CDbpCMAT",
-      "institution_name": "久留米市小規模事業者デジタル化支援補助金（令和８年度）",
+      "institution_name": null,
       "name": "S-00009403",
       "subsidy_max_limit": 200000,
       "target_area_search": "福岡県",
@@ -463,7 +445,6 @@
       "target_number_of_employees": "従業員数の制約なし",
       "title": "【倉敷市】実証実験サポート事業",
       "matched_keywords": [
-        "事業",
         "支援",
         "補助",
         "実証",
@@ -545,14 +526,13 @@
       "acceptance_end_datetime": "2026-12-28T15:00:00.000Z",
       "acceptance_start_datetime": "2026-03-31T23:30:00.000Z",
       "id": "a0WJ200000CDYZ7MAP",
-      "institution_name": null,
+      "institution_name": "久留米市中小企業先端設備等導入支援補助金（令和8年度）",
       "name": "S-00008832",
       "subsidy_max_limit": 500000,
       "target_area_search": "福岡県",
       "target_number_of_employees": "従業員数の制約なし",
       "title": "【久留米市】中小企業止水板等設置事業費補助金（令和8年度）",
       "matched_keywords": [
-        "事業",
         "支援",
         "補助",
         "助成",
@@ -696,6 +676,7 @@
       "title": "女性活躍情報公開促進奨励金　中止届",
       "matched_keywords": [
         "事業",
+        "支援",
         "促進",
         "環境"
       ]
@@ -1129,6 +1110,24 @@
         "事業",
         "支援",
         "補助"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-29T08:00:00.000Z",
+      "acceptance_start_datetime": "2026-03-23T01:00:00.000Z",
+      "id": "a0WJ200000CDY2TMAX",
+      "institution_name": null,
+      "name": "S-00008405",
+      "subsidy_max_limit": 158000000,
+      "target_area_search": "北海道 / 宮城県 / 茨城県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 愛知県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 広島県 / 福岡県 / 佐賀県",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "既存住宅流通活性化緊急促進事業",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "補助",
+        "促進",
+        "地域"
       ]
     },
     {
@@ -3610,6 +3609,25 @@
       "matched_keywords": [
         "事業",
         "支援"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-03-31T14:59:00.000Z",
+      "acceptance_start_datetime": "2026-12-04T00:00:00.000Z",
+      "id": "a0WfQ000004U5zFUAS",
+      "institution_name": null,
+      "name": "S-00010125",
+      "subsidy_max_limit": 0,
+      "target_area_search": "東京都",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和８年度勤務環境改善体制医師派遣等推進事業",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "補助",
+        "人材",
+        "地域",
+        "環境"
       ]
     },
     {
