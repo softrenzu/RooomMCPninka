@@ -1,28 +1,8 @@
 {
   "generated_at": {
-    "utc": "2026-12-24T10:37:07.896936+00:00",
-    "tokyo": "2026-12-24T19:37:07.896936+09:00"
+    "utc": "2026-12-24T18:54:32.066149+00:00",
+    "tokyo": "2026-12-25T03:54:32.066149+09:00"
   },
-  "count": 1,
-  "items": [
-    {
-      "acceptance_end_datetime": "2027-03-31T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-12-04T00:00:00.000Z",
-      "id": "a0WfQ000004U5zFUAS",
-      "institution_name": null,
-      "name": "S-00010125",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度勤務環境改善体制医師派遣等推進事業",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "人材",
-        "地域",
-        "環境"
-      ]
-    }
-  ]
+  "count": 0,
+  "items": []
 }
