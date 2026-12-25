@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-24T18:54:32.066149+00:00",
-    "tokyo": "2026-12-25T03:54:32.066149+09:00"
+    "utc": "2026-12-25T01:26:13.364934+00:00",
+    "tokyo": "2026-12-25T10:26:13.364934+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,7 +27,7 @@
     "DX",
     "AI"
   ],
-  "count": 269,
+  "count": 272,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
@@ -952,6 +952,62 @@
         "開発",
         "研究",
         "実証"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-27T08:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-25T00:00:00.000Z",
+      "id": "a0WfQ000004gVI3UAM",
+      "institution_name": null,
+      "name": "S-00010173",
+      "subsidy_max_limit": 7000000,
+      "target_area_search": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和９年１月募集　サイバーセキュリティ緊急対策促進助成金",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "助成",
+        "導入",
+        "促進",
+        "設備",
+        "AI"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-27T08:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-25T00:00:00.000Z",
+      "id": "a0WfQ000004gVI2UAM",
+      "institution_name": null,
+      "name": "S-00010172",
+      "subsidy_max_limit": 5000000,
+      "target_area_search": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和９年１月募集　緊急強化BCP実践促進助成金",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "助成",
+        "促進",
+        "設備"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-27T08:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-25T00:00:00.000Z",
+      "id": "a0WfQ000004gVI1UAM",
+      "institution_name": null,
+      "name": "S-00010171",
+      "subsidy_max_limit": 10000000,
+      "target_area_search": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "令和９年１月募集　緊急強化BCP実践促進助成金 連携型",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "助成",
+        "促進",
+        "設備"
       ]
     },
     {
