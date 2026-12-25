@@ -1,49 +1,8 @@
 {
   "generated_at": {
-    "utc": "2026-12-25T10:45:24.602196+00:00",
-    "tokyo": "2026-12-25T19:45:24.602196+09:00"
+    "utc": "2026-12-25T18:48:28.437011+00:00",
+    "tokyo": "2026-12-26T03:48:28.437011+09:00"
   },
-  "count": 2,
-  "items": [
-    {
-      "acceptance_end_datetime": "2027-03-05T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-12-24T15:00:00.000Z",
-      "id": "a0WfQ000004SP1BUAW",
-      "institution_name": null,
-      "name": "S-00010121",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【事前相談分】令和９年度病院診療情報デジタル推進事業（電子カルテシステムの整備）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "導入",
-        "促進",
-        "デジタル",
-        "地域"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2027-03-05T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-12-24T15:00:00.000Z",
-      "id": "a0WfQ000004kR2vUAE",
-      "institution_name": null,
-      "name": "S-00010190",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【事前相談分】令和９年度診療所診療情報デジタル推進事業（電子カルテシステムの整備）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "導入",
-        "促進",
-        "デジタル",
-        "地域"
-      ]
-    }
-  ]
+  "count": 0,
+  "items": []
 }

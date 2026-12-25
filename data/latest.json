@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-25T10:45:24.602196+00:00",
-    "tokyo": "2026-12-25T19:45:24.602196+09:00"
+    "utc": "2026-12-25T18:48:28.437011+00:00",
+    "tokyo": "2026-12-26T03:48:28.437011+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,104 +27,10 @@
     "DX",
     "AI"
   ],
-  "count": 266,
+  "count": 261,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-12-25T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-04-16T15:00:00.000Z",
-      "id": "a0WJ200000CDXjxMAH",
-      "institution_name": "【福井県】Ｖ２Ｈ充放電設備設置支援事業補助金",
-      "name": "S-00008169",
-      "subsidy_max_limit": 100000,
-      "target_area_search": "福井県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【福井県】令和８年度 Ｖ２Ｈ充放電設備設置支援事業補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "導入",
-        "設備",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-25T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-04-16T15:00:00.000Z",
-      "id": "a0WJ200000CDXjyMAH",
-      "institution_name": null,
-      "name": "S-00008170",
-      "subsidy_max_limit": 1500000,
-      "target_area_search": "福井県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【福井県】電気自動車用充電インフラ整備促進事業補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "導入",
-        "促進",
-        "設備",
-        "地域",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-25T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-08-01T01:00:00.000Z",
-      "id": "a0WJ200000CDderMAD",
-      "institution_name": null,
-      "name": "S-00009553",
-      "subsidy_max_limit": 1000000,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和8年度SDS電子化補助金",
-      "matched_keywords": [
-        "事業",
-        "補助",
-        "導入"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-25T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-03-31T15:00:00.000Z",
-      "id": "a0WJ200000CDdfpMAD",
-      "institution_name": null,
-      "name": "S-00009563",
-      "subsidy_max_limit": 25000000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度　観光産業の活性化促進事業補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "開発",
-        "促進",
-        "観光",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-25T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-04-01T00:00:00.000Z",
-      "id": "a0WJ200000CDYUlMAP",
-      "institution_name": "誰もが楽しめる自然体験型観光推進事業",
-      "name": "S-00008745",
-      "subsidy_max_limit": 5000000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８度誰もが楽しめる自然体験型観光推進事業補助金",
-      "matched_keywords": [
-        "事業",
-        "補助",
-        "導入",
-        "観光",
-        "環境"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-12-26T00:00:00.000Z",
       "acceptance_start_datetime": "2026-11-23T15:00:00.000Z",
