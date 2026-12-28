@@ -1,8 +1,95 @@
 {
   "generated_at": {
-    "utc": "2026-12-27T19:51:55.868676+00:00",
-    "tokyo": "2026-12-28T04:51:55.868676+09:00"
+    "utc": "2026-12-28T01:19:02.634946+00:00",
+    "tokyo": "2026-12-28T10:19:02.634946+09:00"
   },
-  "count": 0,
-  "items": []
+  "count": 5,
+  "items": [
+    {
+      "acceptance_end_datetime": "2027-01-26T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-28T01:00:00.000Z",
+      "id": "a0WfQ000004OExBUAW",
+      "institution_name": null,
+      "name": "S-00010098",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "2027年度「研究開発型スタートアップの起業・経営人材確保等支援事業/ ディープテック分野での人材発掘・起業家育成事業（NEP）/ 躍進コース GX」の公募",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "開発",
+        "研究",
+        "人材"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-26T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-28T01:00:00.000Z",
+      "id": "a0WfQ000004OAWzUAO",
+      "institution_name": null,
+      "name": "S-00010097",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "2027年度「研究開発型スタートアップの起業・経営人材確保等支援事業/ ディープテック分野での人材発掘・起業家育成事業（NEP）/ 躍進コース カーブアウト」の公募",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "開発",
+        "研究",
+        "人材"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-26T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-28T01:00:00.000Z",
+      "id": "a0WfQ000004IXpdUAG",
+      "institution_name": null,
+      "name": "S-00010076",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "2027年度「研究開発型スタートアップの起業・経営人材確保等支援事業/ ディープテック分野での人材発掘・起業家育成事業（NEP）/ 躍進コース500・3000」の公募",
+      "matched_keywords": [
+        "事業",
+        "支援",
+        "開発",
+        "研究",
+        "人材"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-29T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-28T01:00:00.000Z",
+      "id": "a0WfQ000004THRNUA4",
+      "institution_name": null,
+      "name": "S-00010124",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "「カーボンリサイクル・次世代火力発電等技術開発／CO2分離・回収技術の研究開発」に係る「二酸化炭素固体吸収材等の実用化」及び「二酸化炭素分離膜システム実用化」研究開発の公募",
+      "matched_keywords": [
+        "開発",
+        "研究"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-02-26T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-28T01:00:00.000Z",
+      "id": "a0WfQ000004dhFhUAI",
+      "institution_name": null,
+      "name": "S-00010159",
+      "subsidy_max_limit": 0,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "「ポスト5G情報通信システム基盤強化研究開発事業／生成AI基盤モデル開発のあり方及び成果最大化に関する調査」及び「『NEDO懸賞金活用型プログラム／GENIAC-PRIZE』の運営調査・・・」の公募",
+      "matched_keywords": [
+        "事業",
+        "開発",
+        "研究",
+        "AI"
+      ]
+    }
+  ]
 }
