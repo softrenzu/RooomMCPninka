@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-28T11:48:28.106992+00:00",
-    "tokyo": "2026-12-28T20:48:28.106992+09:00"
+    "utc": "2026-12-28T22:38:51.194795+00:00",
+    "tokyo": "2026-12-29T07:38:51.194795+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,99 +27,10 @@
     "DX",
     "AI"
   ],
-  "count": 256,
+  "count": 251,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-12-28T14:45:00.000Z",
-      "acceptance_start_datetime": "2024-10-29T15:00:00.000Z",
-      "id": "a0WJ200000CDKBZMA5",
-      "institution_name": "病院勤務者勤務環境改善事業・救急医療体制強化事業",
-      "name": "S-00006124",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和６年度　病院勤務者勤務環境改善事業・救急医療体制強化事業（実績報告）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "設備",
-        "人材",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T14:45:00.000Z",
-      "acceptance_start_datetime": "2026-06-17T01:00:00.000Z",
-      "id": "a0WJ200000CDYUPMA5",
-      "institution_name": null,
-      "name": "S-00008723",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度フィンテック企業に対する海外進出支援事業 海外展示会共同出展",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "助成"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T14:45:00.000Z",
-      "acceptance_start_datetime": "2026-06-17T01:00:00.000Z",
-      "id": "a0WJ200000CDYUQMA5",
-      "institution_name": null,
-      "name": "S-00008724",
-      "subsidy_max_limit": 3000000,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和８年度フィンテック企業に対する海外進出支援事業補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "助成"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T14:59:00.000Z",
-      "acceptance_start_datetime": "2026-03-31T15:00:00.000Z",
-      "id": "a0WJ200000CDHQZMA5",
-      "institution_name": "在宅人工呼吸器使用難病患者非常用電源設備整備事業補助金",
-      "name": "S-00005733",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "在宅人工呼吸器使用難病患者非常用電源設備整備事業補助金",
-      "matched_keywords": [
-        "事業",
-        "補助",
-        "助成",
-        "設備"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T15:00:00.000Z",
-      "acceptance_start_datetime": "2026-03-31T23:30:00.000Z",
-      "id": "a0WJ200000CDYZ7MAP",
-      "institution_name": "久留米市中小企業先端設備等導入支援補助金（令和8年度）",
-      "name": "S-00008832",
-      "subsidy_max_limit": 500000,
-      "target_area_search": "福岡県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【久留米市】中小企業止水板等設置事業費補助金（令和8年度）",
-      "matched_keywords": [
-        "支援",
-        "補助",
-        "助成",
-        "導入",
-        "設備",
-        "観光"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-12-30T15:00:00.000Z",
       "acceptance_start_datetime": "2025-11-03T15:00:00.000Z",
