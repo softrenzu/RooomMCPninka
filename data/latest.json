@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-28T01:19:02.634946+00:00",
-    "tokyo": "2026-12-28T10:19:02.634946+09:00"
+    "utc": "2026-12-28T11:48:28.106992+00:00",
+    "tokyo": "2026-12-28T20:48:28.106992+09:00"
   },
   "source": "Jグランツ（jGrants）公開API / デジタル庁",
   "api": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies",
@@ -27,173 +27,10 @@
     "DX",
     "AI"
   ],
-  "count": 265,
+  "count": 256,
   "successful_queries": 19,
   "query_errors": [],
   "items": [
-    {
-      "acceptance_end_datetime": "2026-12-28T03:00:00.000Z",
-      "acceptance_start_datetime": "2026-11-16T01:00:00.000Z",
-      "id": "a0WfQ000003qLZhUAM",
-      "institution_name": null,
-      "name": "S-00009985",
-      "subsidy_max_limit": 0,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
-      "matched_keywords": [
-        "事業",
-        "開発",
-        "研究"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T07:30:00.000Z",
-      "acceptance_start_datetime": "2026-09-30T23:45:00.000Z",
-      "id": "a0WfQ000004W0x3UAC",
-      "institution_name": null,
-      "name": "S-00010131",
-      "subsidy_max_limit": 50000,
-      "target_area_search": "埼玉県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "川越市住宅改修補助金",
-      "matched_keywords": [
-        "支援",
-        "補助",
-        "地域"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T08:00:00.000Z",
-      "acceptance_start_datetime": "2026-06-30T23:30:00.000Z",
-      "id": "a0WJ200000CDbPLMA1",
-      "institution_name": null,
-      "name": "S-00009386",
-      "subsidy_max_limit": 5000000,
-      "target_area_search": "福岡県",
-      "target_number_of_employees": "300名以下",
-      "title": "【久留米市】中小企業先端設備等導入支援補助金（令和8年度）",
-      "matched_keywords": [
-        "支援",
-        "補助",
-        "助成",
-        "導入",
-        "設備",
-        "観光",
-        "環境"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T08:00:00.000Z",
-      "acceptance_start_datetime": "2025-10-27T08:00:00.000Z",
-      "id": "a0WJ200000CDVkeMAH",
-      "institution_name": null,
-      "name": "S-00007421",
-      "subsidy_max_limit": 35000000,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【経済産業省】ものづくり・商業・サービス生産性向上促進補助金（20次締切）",
-      "matched_keywords": [
-        "補助",
-        "導入",
-        "開発",
-        "促進",
-        "設備"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T08:00:00.000Z",
-      "acceptance_start_datetime": "2022-04-01T01:00:00.000Z",
-      "id": "a0W2x000007CStOEAW",
-      "institution_name": "農林水産物認証取得支援事業（水産認証取得支援事業）補助金",
-      "name": "S-00002267",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "農林水産物認証取得支援事業（水産認証取得支援事業）補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "助成"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T08:00:00.000Z",
-      "acceptance_start_datetime": "2023-04-03T00:00:00.000Z",
-      "id": "a0W2x000007CStEEAW",
-      "institution_name": "農林水産物認証取得支援事業（農家認証取得支援事業）補助金",
-      "name": "S-00002265",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "農林水産物認証取得支援事業（農家認証取得支援事業）補助金",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T08:15:00.000Z",
-      "acceptance_start_datetime": "2026-03-31T23:30:00.000Z",
-      "id": "a0WJ200000CDYTvMAP",
-      "institution_name": "久留米市キッチンカー導入事業費補助金（令和８年度）",
-      "name": "S-00008709",
-      "subsidy_max_limit": 300000,
-      "target_area_search": "福岡県",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【久留米市】久留米市キッチンカー導入事業費補助金（令和８年度）",
-      "matched_keywords": [
-        "事業",
-        "補助",
-        "導入",
-        "促進",
-        "設備",
-        "観光"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T08:15:00.000Z",
-      "acceptance_start_datetime": "2026-06-23T23:30:00.000Z",
-      "id": "a0WJ200000CDbpCMAT",
-      "institution_name": null,
-      "name": "S-00009403",
-      "subsidy_max_limit": 200000,
-      "target_area_search": "福岡県",
-      "target_number_of_employees": "20名以下",
-      "title": "【久留米市】久留米市小規模事業者デジタル化支援補助金（令和８年度）",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "導入",
-        "開発",
-        "促進",
-        "観光",
-        "デジタル",
-        "人材",
-        "DX"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2026-12-28T08:15:00.000Z",
-      "acceptance_start_datetime": "2026-04-01T00:00:00.000Z",
-      "id": "a0WJ200000CDY6KMAX",
-      "institution_name": null,
-      "name": "S-00008451",
-      "subsidy_max_limit": 500000,
-      "target_area_search": "全国",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "【倉敷市】実証実験サポート事業",
-      "matched_keywords": [
-        "支援",
-        "補助",
-        "実証",
-        "地域",
-        "AI"
-      ]
-    },
     {
       "acceptance_end_datetime": "2026-12-28T14:45:00.000Z",
       "acceptance_start_datetime": "2024-10-29T15:00:00.000Z",
@@ -582,6 +419,7 @@
       "target_number_of_employees": "従業員数の制約なし",
       "title": "令和8年度 中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）",
       "matched_keywords": [
+        "事業",
         "支援",
         "助成",
         "人材"
@@ -652,6 +490,21 @@
         "支援",
         "開発",
         "研究"
+      ]
+    },
+    {
+      "acceptance_end_datetime": "2027-01-21T03:00:00.000Z",
+      "acceptance_start_datetime": "2026-12-28T04:00:00.000Z",
+      "id": "a0WfQ000004j9UfUAI",
+      "institution_name": null,
+      "name": "S-00010187",
+      "subsidy_max_limit": 4197967000,
+      "target_area_search": "全国",
+      "target_number_of_employees": "従業員数の制約なし",
+      "title": "サイバー脆弱性等緊急点検補助金",
+      "matched_keywords": [
+        "事業",
+        "補助"
       ]
     },
     {
@@ -3461,25 +3314,6 @@
         "助成",
         "デジタル",
         "DX"
-      ]
-    },
-    {
-      "acceptance_end_datetime": "2027-03-31T14:59:00.000Z",
-      "acceptance_start_datetime": "2025-10-29T00:00:00.000Z",
-      "id": "a0WJ200000CDVm7MAH",
-      "institution_name": null,
-      "name": "S-00007438",
-      "subsidy_max_limit": 0,
-      "target_area_search": "東京都",
-      "target_number_of_employees": "従業員数の制約なし",
-      "title": "令和７年度病院勤務者勤務環境改善事業・救急医療体制強化事業",
-      "matched_keywords": [
-        "事業",
-        "支援",
-        "補助",
-        "設備",
-        "人材",
-        "環境"
       ]
     },
     {
